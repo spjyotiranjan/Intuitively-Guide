@@ -6,7 +6,7 @@ updated: 2026-12-19
 # Three.js and GSAP fidelity
 
 > [!important] Creator direction · 17 December 2026
-> When custom code is justified, aim for the best visual fidelity achievable with Three.js and GSAP. Build an original scene, test it at delivery size, and refine what the viewer can see. Save the working approach, references and checks in Obsidian.
+> When custom code is justified, aim for the best visual fidelity achievable with Three.js and GSAP. Build an original scene, test it at delivery size, and refine what the viewer can see. Save the working approach, references and checks in the episode or implementation note in Intuitively-Guide.
 
 For precise 2D motion or simulation, keep the artwork consistent with [[Intuitively/Studio/Visual Guide#Continuous action across scenes]] and the edit in Remotion.
 

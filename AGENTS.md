@@ -2,7 +2,7 @@
 
 Open [Studio Home](Intuitively/Studio%20Home.md) for the studio index. For episode work, find the active note in the [Episode Index](Intuitively/Episodes/Episode%20Index.md), then open the [production skill](Intuitively/Skills/intuitively-production/SKILL.md) and follow its route for the current stage.
 
-The `Intuitively/` directory is an exact copy of the production directory in the Obsidian vault. To browse it in Obsidian, open the repository root as a vault so the original `Intuitively/...` wiki links retain their paths. Some notes also point to local production assets and tool installations under `D:/Intuitively/` or to external services such as Notion. Those links still refer to their original locations.
+This repository is the canonical source for Intuitively scripts, episode records, and production guidance. Read and edit the Markdown files in `Intuitively/`. Follow `[[Intuitively/...]]` links from the repository root, adding `.md` and using any named heading. Notion holds ideas and exact script copies for review. Windows production assets and tool installations are under `D:/Intuitively/`.
 
 ## Skills
 

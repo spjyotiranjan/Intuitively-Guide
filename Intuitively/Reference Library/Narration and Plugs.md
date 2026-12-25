@@ -37,7 +37,7 @@ These observations come from three vidIQ audio analyses. Times are approximate. 
 
 Vary the lead-in to recall a detail from the episode. Keep the final eight words intact, including **tech**. Only change them if the creator explicitly requests a different ending for that episode.
 
-Before synthesis, compare the last eight spoken words in the Obsidian script, Notion copy and Fish request. Ignore performance tags, punctuation and capitalization. Before handoff, check the recording and captions against the same line. Correct any mismatch before delivery.
+Before synthesis, compare the last eight spoken words in the script in Intuitively-Guide, the Notion review copy and the Fish request. Ignore performance tags, punctuation and capitalization. Before handoff, check the recording and captions against the same line. Correct any mismatch before delivery.
 
 For example, “If that one little ‘yes’ surprised you, [friendly, sincere] like and subscribe to understand tech more intuitively.”
 
@@ -108,7 +108,7 @@ The observations below use the saved vidIQ audio analyses from 19 December. The 
 
 ### Emotion tag review
 
-**Mandatory for Shorts and long form.** Use frequent, specific emotion and micro-expression tags across the entire script. Keep their intensity conversational. The request for less humour applies to the number of jokes. Maintain full expressive direction in serious passages too. Preserve the tags in Obsidian, the Notion review copy and the Fish request. Keep captions free of directions.
+**Mandatory for Shorts and long form.** Use frequent, specific emotion and micro-expression tags across the entire script. Keep their intensity conversational. The request for less humour applies to the number of jokes. Maintain full expressive direction in serious passages too. Preserve the tags in the script in Intuitively-Guide, the Notion review copy and the Fish request. Keep captions free of directions.
 
 1. Check every paragraph for a clear starting tone. Carry it through related phrases and cue meaningful changes just before the words they shape. Prefer sentence or clause boundaries. Let the wording and punctuation carry smaller turns.
 2. Check the hook, spoken invitations, examples, technical reasoning, comparisons, discoveries, qualifications and payoff. Give calculations as much attention as the opening. Place any needed cue before a complete phrase. Keep names, numbers with units and technical terms intact.
@@ -141,7 +141,7 @@ In Fish Audio's Drama 3 editor, select the words and choose the matching option 
 
 For each proposed pair, read the surrounding lines first with punctuation and bracket cues alone. If the shift already reads, leave the pair out. When a pair earns its place, wrap one complete phrase with one purpose. Keep names, technical terms and numbers with units together. Never nest, overlap or stack effects. Read into and out of the span at the same conversational pitch and level.
 
-Before script approval and synthesis, reject unnecessary pairs, unmatched tags, opening or closing tags for `<slow>`, `<stress>`, `<whisper>` or `<forceful>`, and bracket cues for whispered or forceful delivery. Preserve the approved wording, punctuation, pauses and cues in Obsidian, the Notion review copy and the Fish request. Strip directions for captions and spoken word counts. On the authorized take, check each retained span in context. A jolt, rushed phrase, exaggerated delivery or abrupt return blocks voice approval until resolved.
+Before script approval and synthesis, reject unnecessary pairs, unmatched tags, opening or closing tags for `<slow>`, `<stress>`, `<whisper>` or `<forceful>`, and bracket cues for whispered or forceful delivery. Preserve the approved wording, punctuation, pauses and cues in the script in Intuitively-Guide, the Notion review copy and the Fish request. Strip directions for captions and spoken word counts. On the authorized take, check each retained span in context. A jolt, rushed phrase, exaggerated delivery or abrupt return blocks voice approval until resolved.
 
 ### Direct each joke
 
@@ -164,7 +164,7 @@ The pause lets the estimate register. The dry turn lands on “yesterday”. Cur
 1. **Short separation.** Use a natural comma at a real clause boundary, introductory phrase, contrast or list break where the speaker needs a light separation. Keep connected words together, including names, numbers with units and technical terms. Avoid inserting a comma inside a tight phrase or using a string of commas to force a longer gap.
 2. **Longer separation.** Use a full stop or question mark when a thought ends. Start a new paragraph when the subject changes. Add an explicit `[pause]` where the listener needs more time than punctuation gives, such as between complete clauses, after a question or before a comparison. Reserve `[long pause]` for a substantial reveal, prediction or reading beat. Put the cue in the actual narration.
 3. **Read through the boundary.** Plan the breath, landing word, time to absorb the evidence and the next thought. Keep a sentence continuous across a shot boundary when the thought continues. Check the flow into the explanation and the closing invitation. In long form, also check the return from the opening invitation. Preserve intended beats and fix cramped answers, rushed jokes, abrupt restarts and repetitive gaps.
-4. **Verify and time.** Compare punctuation and pauses in the approved Obsidian script, Notion review copy and exact Fish request. Check the gaps in the recorded take under [[#Preserve the take in Remotion]]. A cue expresses intent. Use measured A1 word and rest times for picture. Exclude directions from captions and spoken counts and include their effect in the timing budget.
+4. **Verify and time.** Compare punctuation and pauses in the approved script in Intuitively-Guide, the Notion review copy and the exact Fish request. Check the gaps in the recorded take under [[#Preserve the take in Remotion]]. A cue expresses intent. Use measured A1 word and rest times for picture. Exclude directions from captions and spoken counts and include their effect in the timing budget.
 
 **Example** · “When the cache fills up, it has to make room. Which item goes first? [pause] That depends on the policy.”
 

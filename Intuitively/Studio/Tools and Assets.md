@@ -5,7 +5,7 @@ Use the applicable configured tool and reuse working commands, templates and edi
 
 | Task | Preferred route |
 | --- | --- |
-| Vault and tracker | Obsidian CLI for local notes, Notion connector for ideas and script copies |
+| Guide and tracker | Markdown in Intuitively-Guide for production records, Notion connector for ideas and script copies |
 | Layered artwork and alpha exports | Inkscape CLI |
 | Flows and relationships | Mermaid CLI, then restyle editable parts for the episode |
 | Equations | Typst |
@@ -16,7 +16,7 @@ Use the applicable configured tool and reuse working commands, templates and edi
 | Data and motion | Use one timing and data map across illustration, motion, captions and sound. Standalone Three.js with GSAP is a rare exception for a specific 3D detail. The Flat Vector Science Cosmos runtime uses Canvas for story artwork. |
 | Media and sound | FFmpeg for preparation, Remotion for editing and mixing |
 
-The Windows launchers for Inkscape, Mermaid and Shiki are in D:/Intuitively/Animation Templates/Toolchain/Explainers/bin. HyperFrames uses Toolchain/node_modules/.bin/hyperframes.cmd. The shared Windows Remotion install and npm lockfile are in `D:/Intuitively/Animation Templates/Toolchain/Remotion`. Primary and Beta share the local toolchain and vault. Keep account credentials separate.
+The Windows launchers for Inkscape, Mermaid and Shiki are in D:/Intuitively/Animation Templates/Toolchain/Explainers/bin. HyperFrames uses Toolchain/node_modules/.bin/hyperframes.cmd. The shared Windows Remotion install and npm lockfile are in `D:/Intuitively/Animation Templates/Toolchain/Remotion`. Primary and Beta share the local toolchain and Intuitively-Guide checkout. Keep account credentials separate.
 
 ## Commands and dependencies
 - [[Intuitively/Reference Library/Resolve Plugin Inventory|Resolve and Reactor inventory]] records the tools used by existing Resolve projects. Keep the version and dependencies with any reusable sources that use them.

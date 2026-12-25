@@ -1,6 +1,6 @@
 ---
 name: intuitively-production
-description: Route Intuitively scripting, editing, graphics, covers and delivery through the current Obsidian guides.
+description: Route Intuitively scripting, editing, graphics, covers and delivery through the current Intuitively-Guide docs.
 ---
 
 # Intuitively production

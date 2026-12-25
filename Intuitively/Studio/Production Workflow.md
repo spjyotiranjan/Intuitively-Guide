@@ -1,6 +1,6 @@
 # Production Workflow
 
-Use the [[Intuitively/Skills/intuitively-production/SKILL|production skill]] to route the active task. Creator instructions and confirmed episode decisions take priority. Obsidian is the source of truth for all scripting and video instructions, guidelines, scripts and production decisions. Keep ideas in Notion and save the exact script revision in Notion Research & Scripts for review. Start from the selected idea only when the creator requests it.
+Use the [[Intuitively/Skills/intuitively-production/SKILL|production skill]] to route the active task. Creator instructions and confirmed episode decisions take priority. Intuitively-Guide is the source of truth for scripting and video instructions, guidelines, scripts and production decisions. Keep ideas in Notion and save the exact script revision in Notion Research & Scripts for review. Start from the selected idea only when the creator requests it.
 
 ## Idea handoff
 

@@ -1,7 +1,6 @@
 ---
 name: intuitively-narration
-description: Write or revise one selected Intuitively episode when its production starts. Direct the voice, script the format’s channel invitations and prepare the exact Obsidian review revision.
-tags: [intuitively, production]
+description: Write or revise one selected Intuitively episode when its production starts. Direct the voice, script the format’s channel invitations and prepare the exact script revision for review.
 ---
 
 # Write for one episode
@@ -11,7 +10,7 @@ Read this guide through [[Intuitively/Skills/intuitively-production/SKILL|Intuit
 ## Before the first line
 
 1. Resolve the selected format, INTU ID, episode, existing draft, approval and creator decisions through [[Intuitively/Studio/Production Workflow|Production Workflow]]. Reuse the existing record. Preserve approved versions. If the exact draft is already approved, carry it forward unless a revision was requested.
-2. Use this Obsidian guide, the episode note and any applicable series notes. Check the selected idea for evidence. Verify claims against primary sources. Respect the latest creator decisions. Use [[Intuitively/Studio/Tools and Assets#Direct tool use|Tools and Assets]] for evidence and handoff.
+2. Use this guide, the episode note and any applicable series notes. Check the selected idea for evidence. Verify claims against primary sources. Respect the latest creator decisions. Use [[Intuitively/Studio/Tools and Assets#Direct tool use|Tools and Assets]] for evidence and handoff.
 3. Write the title promise, likely misconception, proof and final answer in one sentence each. Compare two or three concrete opening anchors. Verify the strongest with a primary source or reproducible example. Record the test inputs, output, assumptions and limitations. Label models, estimates and illustrative examples as such. Keep them distinct from measured results.
 
 ## Draft in spoken English
@@ -95,5 +94,5 @@ On each new or revised take, run the [[Intuitively/Reference Library/Narration a
 
 - Expand numbers and abbreviations as spoken. Estimate seconds as spoken words × 60 ÷ (measured base WPM × speed) + planned pauses. Start with 145 base WPM when unmeasured. Count each break once. If the draft runs short, strengthen a missing explanation or test. Use the remaining time to clarify the hardest step or give the viewer a moment to absorb the evidence.
 - Complete the [[#Check the flow before approval|flow check]] on every draft and revision. Record any tricky transition or retained joke with its cue and reason in the review notes. Verify claims, pronunciation and payoff. Strip directions only for captions, spoken counts and word comparisons. Keep the timing estimate, sources and packaging rationale separate. No test synthesis while writing.
-- Keep the canonical script and review notes under Intuitively/Episodes in Obsidian. Save the exact narration in the existing Notion Research & Scripts record or create one linked to the episode. Keep the revision and Review status aligned, preserve previous versions and link the Notion copy from the Obsidian episode note. Verify the saved words and await explicit approval of the full script.
+- Keep the canonical script and review notes under `Intuitively/Episodes/` in this repository. Save the exact narration in the existing Notion Research & Scripts record or create one linked to the episode. Keep the revision and Review status aligned, preserve previous versions and link the Notion copy from the episode note in this repository. Verify the saved words and await explicit approval of the full script.
 - With production authorized and the text approved, check for an existing take, provider limit, quote and pronunciation. Use the private Intuitively Professional voice with Fish Audio Drama 3. Keep the approved text together where possible. One authorized take covers the full narration, including the format’s invitations. Reuse it for cut revisions. Obtain separate approval for additional paid takes. Follow [[Intuitively/Studio/Intuitively Edit Standard|Edit Standard]] for the edit, captions and delivery.
