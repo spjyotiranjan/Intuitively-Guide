@@ -2,6 +2,8 @@
 
 Start with [[Intuitively/Skills/intuitively-production/SKILL|Intuitively production]] to load the guide for the current task.
 
+Open [YouTube Delivery](Studio/YouTube%20Delivery.md) for vidIQ packaging and scheduling, and [Cloud Studio](../README.md#cloud-studio) for the Remotion workspace.
+
 | Studio guide | Covers |
 | --- | --- |
 | [[Intuitively/Skills/intuitively-narration/SKILL\|Script and narration]] | Story and detail balance for Shorts and long form, scripted pauses, expressive delivery and [[Intuitively/Reference Library/Script and Narration Review\|worked examples]] |

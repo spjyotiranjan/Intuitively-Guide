@@ -210,7 +210,7 @@ If the authentic material is missing or unverified, flag the shot and locate a g
 
 ## Internal references
 
-Open **Intuitively - TEST 01 - Call from Mom** in Resolve to inspect the original editable reference timelines. Use Remotion for new reference edits. The exported studies demonstrate individual techniques. Episode intros, captions, sound and delivery still follow the [[Intuitively/Studio/Intuitively Edit Standard|Edit Standard]].
+Use the [exported transition studies](References/Transitions) to review **Intuitively - TEST 01 - Call from Mom**. Use Remotion for reference edits and new production. The exported studies demonstrate individual techniques. Episode intros, captions, sound and delivery still follow the [[Intuitively/Studio/Intuitively Edit Standard|Edit Standard]].
 
 **R03 · Explain by showing a difference**  
 Give the viewer a moment to match the phone number before revealing the name. When the caller changes, hold the rest of the frame steady. Mark only the digits that changed. Use the same principle for code, diagrams and data.

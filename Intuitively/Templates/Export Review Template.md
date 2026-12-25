@@ -6,11 +6,10 @@ kind: export-review
 
 # Delivery record
 
-Use the existing episode note. No separate report required.
+Record these fields in the episode note and update the [release queue](../Episodes/Release%20Queue.md) using [YouTube Delivery](../Studio/YouTube%20Delivery.md).
 
-- Explicit creator export instruction and date (never export automatically)
-- Approved timeline and title
-- Destination and render outcome
-- Any actual failure or outstanding creator decision
-
-Only after the creator explicitly says to export (never automatically from a request to make, edit, revise or test a video), render the approved timeline and use the render job’s completion or failure status. Do not verify the video during or after export. Skip playback, decoding, FFprobe, frame sampling, audio measurements and separate verification reports unless explicitly requested.
+- Creator approval date, approved Remotion composition, MP4 path and render outcome.
+- Primary and supporting keywords, vidIQ demand evidence, final title, description and tags.
+- In-house thumbnail version, caption files and any destination limitations.
+- YouTube channel, approved timing with UTC offset, audience and visibility settings, and any quoted credits.
+- Approved vidIQ draft revision, post and publication IDs, YouTube URL and actual delivery state.

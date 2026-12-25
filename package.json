@@ -1,0 +1,17 @@
+{
+  "name": "intuitively-guide",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "studio": "remotion studio remotion/index.jsx --port=3000 --no-open",
+    "browser:ensure": "remotion browser ensure",
+    "compositions": "remotion compositions remotion/index.jsx"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  }
+}

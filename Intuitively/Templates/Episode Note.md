@@ -10,7 +10,7 @@ script_revision:
 
 # Episode production
 
-Read [[Intuitively/Studio/Intuitively Edit Standard|Intuitively Edit Standard]] before production. Save the cut and leave its preview paused in Remotion Studio for review. Never export automatically — export only after the creator explicitly says to export.
+Read [[Intuitively/Studio/Intuitively Edit Standard|Intuitively Edit Standard]] before production. Save the cut and leave its preview paused in Remotion Studio for review. Render after the creator requests export or approves the finished cut for delivery.
 
 ## Handoff
 
@@ -80,11 +80,8 @@ Use this list for the current version. A check requires evidence from the actual
 
 Record the affected cue, range, issue, correction and recheck result here. Link the existing timing evidence. Leave playback and listening to the creator.
 
-- [ ] **Export held until explicitly requested.** Timeline source is saved and its preview is paused in Remotion Studio; no automatic export performed. Wait for the creator to explicitly say to export before running any final render.
+- [ ] **Delivery approval.** Save the timeline and leave Remotion Studio paused for review. Record the creator's approval before final render.
 
 ## Final package
 
-- Explicit creator export instruction and date (required before any Remotion export render)
-- Approved title, delivery folder, render outcome and any real blocker.
-- Title-named MP4 and thumbnail. Include captions in Shorts and English.srt for long form.
-- Next action if needed. Keep publishing authorization separate.
+Follow [YouTube Delivery](../Studio/YouTube%20Delivery.md) and use the [delivery record fields](Export%20Review%20Template.md). Record the approved cut and render, keyword evidence, final title, description, tags, our selected thumbnail, the approved IST slot, vidIQ status and YouTube URL.

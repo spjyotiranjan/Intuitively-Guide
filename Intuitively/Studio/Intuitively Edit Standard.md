@@ -115,13 +115,12 @@ Skip routine preflights, proofs, test edits, node readbacks, broad technical rev
 
 ### Delivery
 
-> [!important] Never export automatically · Creator direction · 23 December 2026
-> Do **not** export or render a final MP4 automatically when asked to make, edit, revise or test a video (including adherence or style tests). Save the Remotion timeline source and leave the preview paused in Remotion Studio for creator playback. Run an export **only** after the creator explicitly says to export, and record that instruction and date before starting a Remotion render job.
+> [!important] Delivery approval
+> Save the editable timeline and leave the preview paused in Remotion Studio for creator review. Render a final MP4 after the creator explicitly requests export or approves the finished cut for delivery.
 
-- Export the approved named timeline only when the creator explicitly instructs to export. Use high-quality H.264 MP4 with stereo AAC and rely on Remotion's render status. Skip video checks during and after export, including decode, playback, FFprobe, sampled frames and audio measurements, unless explicitly requested.
-- Keep edits and intermediate assets in the working project. Leave intermediate review MP4s, DRPs, DRTs and ZIPs out of the handoff.
-- Place the title-named MP4 and Thumbnail.png or Thumbnail.jpg under D:/Intuitively Final Videos/Shorts/S## or D:/Intuitively Final Videos/Long Form/L##. Short captions are in-video. Long form includes separate UTF-8 English.srt timed to the final speech, including both cues. Use short phrases, up to two lines of about 42 characters, with ordered timestamps and no overlap.
-- Record the timeline, actual paths and render outcome. Use the [[Intuitively/Studio/Thumbnail Guide|Thumbnail Guide]] when preparing a cover. Authorization to export is scoped to local delivery.
+- Export the approved named composition as high-quality H.264 MP4 with stereo AAC. Record Remotion's completion or failure status. Skip video checks during and after export unless explicitly requested.
+- Place the title-named MP4 and in-house thumbnail under `out/<INTU-ID>/`. Short captions are in-video. Long form includes a separate UTF-8 `English.srt` timed to final speech, including both cues. Use short phrases, up to two lines of about 42 characters, with ordered timestamps and no overlap.
+- Record the timeline, output paths and render result. Follow [YouTube Delivery](YouTube%20Delivery.md) for the metadata, final package approval and vidIQ scheduling.
 
 ## 7. Shorts · 14 December 2026
 Keep the premise immediate and use one visible change per turn in the explanation. Keep active-word captions on V3 in short, high-contrast phrases clear of interface controls, the lower overlay and the action. Caption actual speech without performance tags. Time both spoken cues to scene-specific transitions.

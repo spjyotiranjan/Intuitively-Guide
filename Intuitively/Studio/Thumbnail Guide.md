@@ -41,6 +41,8 @@ Before sketching or revising a cover, run the vidIQ reference pass using [[Intui
 - Deliver 1920 × 1080 for long form and 1080 × 1920 for Shorts by default. Recompose for the vertical crop and its overlays. Check the landscape cover at 320 × 180 and 168 px wide, and the vertical cover at phone size. Keep the headline and topic readable with the title hidden.
 - Save the versioned PNG or JPG and editable master. Record the design choice, source rights, deliverable and actual approval. For a packaging test, vary one element and judge performance from comparable channel results.
 
+If the selected vidIQ title improves the angle, reassess the pairing and revise our editable thumbnail when it improves the package. Use vidIQ's title suggestions and evaluation to inform the decision. Create and revise the artwork in-house. See [YouTube Delivery](YouTube%20Delivery.md).
+
 ## Approved references
 ### L02 · One call. Two signals.
 

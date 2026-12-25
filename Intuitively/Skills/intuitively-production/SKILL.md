@@ -1,6 +1,6 @@
 ---
 name: intuitively-production
-description: Route Intuitively scripting, editing, graphics, covers and delivery through the current Intuitively-Guide docs.
+description: Route Intuitively scripting, editing, graphics, covers and delivery through the GitHub production guides and cloud Remotion workspace.
 ---
 
 # Intuitively production
@@ -16,7 +16,7 @@ Start with the active episode note. Before acting, open and apply each linked re
 >
 > **Review.** On every cut and revision, open the [[Intuitively/Studio/Intuitively Edit Standard#5. Voice and sound|speech and A1 checks]], the [[Intuitively/Studio/Intuitively Edit Standard#Final cut and motion check|focused cut and motion check]], and the [[Intuitively/Templates/Episode Note#Before creator review|episode checklist]]. Check all required beats, including slow moves and dead zones inside rendered clips, the format’s channel branding and the final hold. Repair and recheck defects before handoff. Skip similarity checks at handoff and export.
 >
-> **Export gate · Never export automatically · 23 December 2026.** A request to make, edit, revise or test a video does **not** authorize exporting a final file. Save the Remotion timeline source and leave the preview paused in Remotion Studio for creator playback. Run an export only after the creator explicitly says to export.
+> **Delivery.** Save the timeline and leave Remotion Studio paused for creator review. Render the approved cut when asked to export or when the creator approves it for delivery. Follow [YouTube Delivery](../../Studio/YouTube%20Delivery.md) to prepare the release and schedule the exact approved package through vidIQ.
 >
 > **Sound effects.** Open and apply the [[Intuitively/Reference Library/Audio Sourcing and Sound Design#Transitions and sound cues|sound effects standard]] when planning, spotting and reviewing the cut. Every scene and transition needs professional coverage that is subtle, audible and clear of speech.
 >
@@ -30,6 +30,6 @@ Start with the active episode note. Before acting, open and apply each linked re
 | Make an asset or choose a tool | Relevant [[Intuitively/Studio/Tools and Assets]] section |
 | Design or revise a cover | [[Intuitively/Studio/Thumbnail Guide]], including its reference pass |
 | Research, score packaging or spend vidIQ credits | Relevant [[Intuitively/Studio/vidIQ and YouTube Learning]] section |
-| Export an approved cut (only when explicitly told to export) | [[Intuitively/Studio/Intuitively Edit Standard#Delivery\|Delivery]] |
+| Render or schedule an approved cut | [Edit Standard delivery](../../Studio/Intuitively%20Edit%20Standard.md#delivery) and [YouTube Delivery](../../Studio/YouTube%20Delivery.md) |
 
-Generate story scenes through [[Intuitively/Studio/Explainer Video Styles|explainer-video]] in Flat Vector Science Cosmos. Use the [[Intuitively/Studio/Intuitively Edit Standard#Remotion workflow|Remotion workflow]] for detail scenes, transitions, editorial and finishing. Keep standalone Three.js and GSAP detail work for rare spatial explanations. Follow the Edit Standard for the final abrupt-cut and motion check with fixes, and export scope. Leave playback to the creator and hold all exports until the creator explicitly says to export. Use the episode’s Remotion project and load specialist help only for a specific operation that needs it. Historical copies and optional examples stay out of routine context.
+Generate story scenes through [[Intuitively/Studio/Explainer Video Styles|explainer-video]] in Flat Vector Science Cosmos. Use the [[Intuitively/Studio/Intuitively Edit Standard#Remotion workflow|Remotion workflow]] for detail scenes, transitions, editorial and finishing. Keep standalone Three.js and GSAP detail work for rare spatial explanations. Follow the Edit Standard for the final abrupt-cut and motion check with fixes, and export scope. Leave playback to the creator and follow the delivery approval above. Use the episode’s Remotion project and load specialist help only for a specific operation that needs it. Historical copies and optional examples stay out of routine context.

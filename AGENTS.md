@@ -2,7 +2,7 @@
 
 Open [Studio Home](Intuitively/Studio%20Home.md) for the studio index. For episode work, find the active note in the [Episode Index](Intuitively/Episodes/Episode%20Index.md), then open the [production skill](Intuitively/Skills/intuitively-production/SKILL.md) and follow its route for the current stage.
 
-This repository is the canonical source for Intuitively scripts, episode records, and production guidance. Read and edit the Markdown files in `Intuitively/`. Follow `[[Intuitively/...]]` links from the repository root, adding `.md` and using any named heading. Notion holds ideas and exact script copies for review. Windows production assets and tool installations are under `D:/Intuitively/`.
+Use this GitHub repository for current production guides, scripts, episode decisions and release records. Work in the [cloud studio](README.md#cloud-studio) and use Remotion for editing and rendering. Older references can still point to original Windows assets and project files. Follow `[[Intuitively/...]]` links from the repository root, adding `.md` and using any named heading. Notion holds ideas and exact script copies for review.
 
 ## Skills
 
@@ -13,6 +13,8 @@ This repository is the canonical source for Intuitively scripts, episode records
 | [Thumbnails skill](Intuitively/Skills/intuitively-thumbnails/SKILL.md) | Start or revise an episode cover and find the thumbnail requirements. |
 
 ## Studio guides
+
+For release preparation, follow [YouTube Delivery](Intuitively/Studio/YouTube%20Delivery.md) and check the [release queue](Intuitively/Episodes/Release%20Queue.md) alongside vidIQ and YouTube.
 
 | Document | When to use it |
 | --- | --- |
