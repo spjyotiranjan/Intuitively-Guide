@@ -1,0 +1,86 @@
+---
+name: intuitively-script-writing
+description: Draft, review, and adapt Intuitively YouTube narration for Fish Audio Drama 3 and prepare linked storyboards when requested. Use for approved Shorts, long-form scripts, Everyday Tech, Tech Discovery, Deep Tech, DSA, delivery cue passes, scheduled script-only Notion writing, and script or storyboard feedback.
+---
+
+
+
+# Intuitively script writing
+
+## Read the live editorial sources
+
+- Start in [Intuitively](https://app.notion.com/p/42d90d4cab2381dbaa6fd4a138ed33cb). Read the [Channel Bible](https://app.notion.com/p/42d90d4cab2381cfa67cf273204ce4b8), [Automation Playbook](https://app.notion.com/p/42d90d4cab2381deb59ff0c305e4a605), and [visual standard](https://app.notion.com/p/42e90d4cab2381e795a7ea07deedc2d4). For a tracked episode, resolve the exact tracker ID, approved idea, linked flow revision, script, storyboard and series where relevant.
+- Fetch project-wide and exact-episode decisions from the [live private registry](https://app.notion.com/p/42e90d4cab2381b5bb83ea17dd3492b4). Use current approvals and their stated scope. Resolve L01 as INTU-1. Keep its story choices scoped to that episode. When live sources are unavailable, identify the gap and limit dependent work to provisional text review or concept development.
+- Read an existing draft in full for critique. Draft a tracked script from its approved idea. Use the current linked flow and its exact revision when one exists; otherwise develop a flow internally if useful. Do not require a separate flow approval or Selected month before script writing. Preserve approved flows and creator edits. Apply separate creator approvals for the exact final script, production and publication. Keep all script-writing tasks text-only; audio generation and credit use belong exclusively to separately authorized production.
+
+## Workflow and scheduled script-only mode
+
+Follow the four visible Idea Bank stages: Ideas waiting for approval → Script waiting for approval → In production → Done. Track publication separately. For the daily 12 PM IST High-Fidelity Scripts automation:
+
+- Resolve all approved Ideas at Script waiting for approval, across Shorts and all long-form categories. Read the related episode, flow (if any), scripts and storyboards; paginate and check for existing review drafts. Skip completed, Ready to publish, Scheduled, Published, On hold, rejected or withdrawn material.
+- Generate only a copy-ready narration script, not a separate flow or storyboard document. Use story structure privately during drafting; existing linked flows and storyboards are read-only in this mode. Save narration in the existing Notion Research & Scripts database as Type Script, Status Review, with the actual Episode relation and revision. Keep timing, sources, pronunciation and version metadata outside the spoken block. Preserve prior drafts in the script's own version history or clearly separated archive rather than altering a storyboard. Verify the stored content, relation and review status; report blockers and saved script links, and do not claim a successful write if verification fails.
+- Never call Fish Audio, ElevenLabs or any speech-synthesis/audio-generation tool during script writing, including for tests, timing or previews. Do not generate voice, render audio, spend audio credits, produce video, approve a script or publish. Use the rates below solely to estimate the written script's length. Keep the idea at Script waiting for approval until the creator explicitly approves the script and begins production.
+
+For manual script writing or review, follow the requested scope. Create or revise a separate linked storyboard or flow only when requested or authorized in that task; use the storyboard guidance below. Do not treat a script request as permission to synthesize audio or to begin production.
+
+## Write the spoken story
+
+Open on a concrete event, question or problem the viewer recognizes. Invite a prediction, then change what the viewer knows one causal step at a time. Connect each visible outcome to the action that caused it. Speak like someone explaining a fascinating thing to a friend in an everyday conversation, not a lecturer reading study material or a narrator reciting an article. Use conversational English, natural contractions and the creator’s natural accent. Mix sentence lengths, use questions and reactions only when they feel spontaneous, and let ideas connect naturally. Avoid stiff definitions, formulaic rhetorical questions, repeated punchlines, artificial suspense and over-scripted transitions. Give unfamiliar terms an everyday explanation before relying on their names. Return to the opening question at the end.
+
+| Format or lane | Story progression |
+| --- | --- |
+| Everyday Tech / How It Knows | Start with a familiar mystery. Compare plausible analogies when useful in the storyboard. Choose one that can carry the story, test it against a failure or a new observation, then map it to the real mechanism and explain its limits. |
+| Tech Discovery | Open with a practical problem. Show a reproducible task using the tool. Then give the outcome, limitations, strengths and where an alternative makes sense. Clearly identify untested walkthroughs or claims. |
+| Deep Tech / DSA / AI systems / microservices | Start with the problem and prerequisites. Derive the mechanism through examples, counterexamples or evolving pseudocode. Explain trade-offs and application. For research, include what was measured, the comparison and limitations. Respect approved series progression and defer new pseudocode-board design until approved. |
+| Shorts | Use one surprising problem, one mechanism and one memorable payoff. Hook within the first 1–3 seconds, enter the action immediately and aim for 50–55 seconds of finished narration at 1.2×. Avoid filler, long introductions and multiple competing ideas. |
+
+Verify technical claims against primary sources and distinguish documented behavior from illustrative examples and untested demos. Keep humor minimal, natural and subordinate to understanding; do not force a joke quota, constant sarcasm, or repeated comic beats. Use a brief, original situational aside only when it genuinely fits the explanation. Prefer natural comic timing and wording to performative reactions. Check dates and relevance if referencing a current tech meme; omit a stale or distracting reference. Never use laughter, chuckling or giggling delivery tags. Fit any approved intro, like or subscribe cue unobtrusively into the episode’s rhythm and viewer payoff; skip it if it harms clarity or runtime.
+
+## Direct the Intuitively voice
+
+Write for the creator’s private Intuitively Professional voice clone using Fish Audio Drama 3. Use the format-specific synthesis rates below as writing-length targets, not instructions to generate audio. Set synthesis speed only during separately authorized production. Leave most lines untagged.
+
+| Format | Target finished narration | Fish Audio speed | Provisional spoken-word budget |
+| --- | --- | --- | --- |
+| Shorts | 50–55 seconds | 1.2× | 140–165 words |
+| Long-form (all three editorial categories) | 6–7 minutes | 1.1× | 925–1,155 words |
+
+The budgets assume an unaccelerated baseline of 140–150 spoken words/minute and no substantial planned silence. They are estimates, not mandatory quotas. Use measured pace for the creator’s clone when available from prior authorized production; do not create a new test to measure it. Calculate the budget as baseline words/minute × synthesis speed × (target seconds minus planned pauses in seconds) / 60. Count spoken words (including the spoken expansion of numbers or acronyms), excluding bracketed directions and all metadata. Allow natural breathing, emphasis, pauses and the visual payoff; shorten or rewrite rather than rushing. Record format, target duration, estimated spoken-word count, baseline assumptions and planned speed separately from narration. The actual rendered take determines runtime and must be checked later in production. For authorized long-form narration, the preferred starting output gain is −2 dB, applied once in synthesis or editing, consistent with the scoped production decision; do not generalize that gain to Shorts without a matching approval.
+
+| Story beat | Default delivery |
+| --- | --- |
+| Cold-open question or new puzzle | [curious] at the start of the question when its wording needs a lift. |
+| Analogy or familiar setup | Conversational and untagged. Try [warm] when the transition needs intimacy. |
+| Reframe or reveal | [quietly surprised] when a discovery earns it. Put [pause] where the viewer should have time to register it. |
+| Technical mechanism or difficult step | Use calm, short, untagged lines. Try [calm] at the transition into a dense explanation. Give a key word local emphasis only when it clarifies the causal link. |
+| Side joke | Use a rare, original situational aside and let the wording and natural timing carry it. Prefer untagged delivery; [dryly] is optional only if a genuinely understated line needs it. Do not add audible laughter or chuckle cues. |
+| Payoff or demo success | Give the payoff a measured, confident delivery. [satisfied] can suit a resolved puzzle. Reserve [excited] for a genuinely energetic discovery or demo. |
+
+Place one short square-bracket delivery cue immediately before the sentence or phrase it should guide. Put an event cue such as [pause] at the exact point it should occur. Use one primary direction per sentence as a practical default. Space out shifts and keep connective lines untagged. Treat [warm], [dryly] and [quietly surprised] as open-language directions that can vary with voice and context. Keep [long pause] rare; avoid audible reaction effects and all laugh, chuckle or giggle tags (including variants). Set exact silence, music, scene timing and sound effects in the edit, not in the copy-ready narration.
+
+Drama 3 also supports paired tags scoped to the words they wrap. Keep the canonical Notion script square-bracket-only. When explicitly asked for render markup, provide a separate copy or mapping with brief paired tags such as <emphasis>this exact request</emphasis>, <slow>one operation at a time</slow> or <soft>keep this to yourself</soft>. Close every tag. Drama 3 also supports whisper, fast, stress and forceful as pairs. Keep paired spans short. Avoid legacy S1 parenthesis syntax, timed SSML breaks, conflicting or stacked directions, and speaker IDs in single-narrator scripts. Simplify a direction or remove it if the model reads it aloud or overplays it. Treat pause duration as variable.
+
+Use punctuation and paragraph breaks first. For tricky names, acronyms and technical tokens, keep pronunciation guidance and the official display spelling in separate notes or in a storyboard when authorized. If needed, write the intended spoken expansion or an approved phonetic spelling in narration. Check surface support before using Fish phoneme or dictionary controls. Estimate length using the draft’s spoken words, the appropriate synthesis rate, and pauses. Rephrase tongue-twisters and perform a text-only pacing review; no synthesized read-through or audio test during script writing. The earlier L01 test informed the long-form pace but is not a calibrated timing guarantee for all scripts. Full runtime depends on the finished take.
+
+Text-only style example:
+
+    [curious] You unlock your phone with your face. So what does the website actually check?
+
+    Your phone can use a private key to answer the website’s request. Each request gets a fresh challenge.
+
+    [pause] Yesterday’s answer can be genuine and still fail today’s check.
+
+## Return the script and optional storyboard
+
+1. Return one copy-ready narration block containing only spoken words and concise square-bracket delivery cues. Keep titles, speakers, shot labels, timestamps, pronunciation notes, source links and editing notes outside it. For a cue-only request, preserve spoken wording and put any wording suggestions outside the copy block.
+2. Only when separately requested or authorized outside the scheduled script-only mode, provide a linked, separate storyboard or cue rationale. Include beat, estimated time, what changes and stays recognizable on screen, causal explanation, camera or transition, technical source, pronunciation and edit audio as applicable. Use readable 2D for abstract flows and selective 3D where spatial understanding benefits. Preserve the dark visual identity and the live reference priority for the episode. Give the viewer a beat to see the result of an action before stepping into the next idea. Keep narration and visuals aligned on visible cause and effect.
+3. When asked to save or running the scheduled script task, use the existing episode and linked Research & Scripts records. Preserve the exact existing flow link and revision where available; do not invent a flow or revision. Keep drafts in Review and approval fields unmarked until explicit approval. Increment revision for material changes and verify preservation of prior full drafts before replacing an unapproved script. In scheduled mode, archive within the script record or its version history; never overwrite a current review draft or edit the storyboard. In an authorized manual script-and-storyboard revision, a linked storyboard archive may be used. Flag stale flow and approval conflicts. Preserve approved script text unless the creator authorizes an exact revision.
+
+## Review before delivery
+
+- Check that the opening and payoff answer the same question, every claim has support, and the analogy’s limits are clear.
+- Check that core technical phrases are pronounceable at the correct format speed (1.2× for Shorts; 1.1× for long-form), the narration meets its estimated runtime after pauses, and the story works without its performance cues.
+- Check for balanced tags, sparse emotion cues, no laughter/chuckle/giggle cues, restrained humor, and natural everyday speech. Keep spoken copy separate from sources, timing, editing instructions and any authorized storyboard.
+- Confirm the exact script, existing flow if present, episode relation and approval status. Keep optional voice directions provisional until listened to during authorized production. For scheduled runs, verify the Notion script was saved in Review; no separate storyboard/flow writes or audio-generation calls.
+
+Fish Audio references: [Drama 3 controls](https://docs.fish.audio/features/text-to-speech/drama-3), [emotion and pacing cues](https://docs.fish.audio/developer-guide/core-features/emotions), [MCP tools](https://docs.fish.audio/overview/mcp/tools), [pronunciation controls](https://docs.fish.audio/developer-guide/core-features/fine-grained-control).
