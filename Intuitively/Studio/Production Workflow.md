@@ -54,4 +54,6 @@ Use the exact code from the Notion idea name for all three folders. Preserve lea
 
 Local copies are temporary. Verify each Drive upload and record its link before reporting delivery. If access fails, keep the local files and mark the transfer pending.
 
+After the creator approves the cut and the complete export is verified in `Intuitively Final Video/<code>/`, move the matching `Intuitively Temp/<code>/` folder to Google Drive Trash. If the export or upload is incomplete, keep the Temp folder.
+
 Shared editable marks and lettering live in the [[Intuitively/Graphics Pack/Channel Identity/Channel Identity|Graphics Pack]]. Use the [[Intuitively/Studio/Tools and Assets|tool guide]] only for the technique in use.
