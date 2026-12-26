@@ -7,6 +7,8 @@ The single Explainer Video style for Intuitively is **Flat Vector Science Cosmos
 
 ## Choose the treatment for each shot
 
+For Shorts, apply the [[Intuitively/Studio/Visual Guide#Episode palette|vibrant Shorts palette]] to the story scene, detail layers and transitions. Replace blue in template artwork and use the same colours for the same objects across shots. Check the result at phone size.
+
 - **Story scenes in Shorts and long form.** Generate every story scene in **Flat Vector Science Cosmos** (`kurzgesagt-cosmos`). This includes character action, scenes that show the viewer’s situation, illustrated analogies, narrative hooks and returns to the story. Use the template’s rounded vector shapes, expressive posing, layered depth and continuous movement with original episode artwork in the [[Intuitively/Studio/Visual Guide#Episode palette|Intuitively palette]]. A technical hook can open on actual evidence as a detail shot.
 - **Detail scenes in Shorts and long form.** Keep the [[Intuitively/Studio/Intuitively Edit Standard#Remotion workflow|current studio treatment]] for genuine captures, diagrams, code, equations, benchmarks and mechanism close-ups. Use the episode’s established framing, illustration, type and palette.
 - **Between scenes.** Keep the existing [[Intuitively/Studio/Transition References#Liquid Transition naming|Liquid Transition]] edit. Match a recognizable object, contour or motion across the outgoing and incoming views. Choose **Liquid Wipe**, **Shape Morph** or **Displacement** according to what carries the action. Plan timing on corrected A1 and follow the [[Intuitively/Studio/Visual Guide#Keep the layer change invisible|invisible handoff rule]]. Choose transitions using the studio continuity rules for each handoff.
