@@ -3,3 +3,6 @@ node_modules/
 /out/
 .env
 .env.*
+
+# S13 working media is kept with the episode on Drive.
+/public/S13/

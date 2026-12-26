@@ -1,0 +1,8 @@
+{
+  "text": "[curious] How does Claude Opus five point six turn a prompt into a car you can <emphasis>actually steer</emphasis>?\n\n[conversational] Think of a workshop. Opus is the brain. It plans a car, a track, and a race against the clock. Claude Code is the hands. It edits project files and can run a build.\n\n[guiding] Unreal Engine is the workshop. The car model can come from Blender. A script can place barriers in the editor. And Blueprints give Unreal the rules for what happens when you hit the gas.\n\n[intrigued] Now comes the test drive. Say the car goes straight through a barrier.\n\n[deadpan] Great shortcut.\n\n[measured] Show Claude Code what happened. It can adjust the collision settings. Then you try the same corner again.\n\n[satisfied] Now <emphasis>close Claude</emphasis> and hit the gas. Unreal reads your input, moves the car, and draws the next frame. The timer’s still ticking.\n\n[warm] If you’d keep that shortcut, like and subscribe to understand tech more intuitively.",
+  "language": "en",
+  "voice_id": "eb832813c1334ad29a268dbb8ce5139a",
+  "model": "drama-3",
+  "speed": 1.1,
+  "sample_rate": 44100
+}

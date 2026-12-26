@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="390" viewBox="0 0 330 390">
+<g id="Circuit-logo" transform="translate(-185 -148)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path id="Ivory-trace" stroke="#f4f0e4" stroke-width="14" d="M399 177H237L203 211V224L216 237H281Q299 237 299 255V441Q299 459 281 459H225L203 481V509L217 523H463L497 489V475L485 463H419Q401 463 401 445V395"/>
+<path id="Signal" stroke="#ffda39" stroke-width="14" d="M401 395V273L435 239H474L497 216V191L483 177H457"/>
+<g id="Contacts" stroke-width="5" fill="#411426"><circle cx="401" cy="395" r="11" stroke="#f5eee1"/><circle cx="418" cy="256" r="11" stroke="#eadcb4"/></g>
+<path id="Tip" fill="#ffda39" d="M439 177L457 159L475 177L457 195Z"/></g>
+</svg>

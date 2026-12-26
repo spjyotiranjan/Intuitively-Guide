@@ -1,0 +1,1180 @@
+[
+  [
+    {
+      "text": "How",
+      "startMs": 240,
+      "endMs": 420,
+      "timestampMs": 240,
+      "confidence": null
+    },
+    {
+      "text": "does",
+      "startMs": 420,
+      "endMs": 640,
+      "timestampMs": 420,
+      "confidence": null
+    },
+    {
+      "text": "Claude",
+      "startMs": 640,
+      "endMs": 1040,
+      "timestampMs": 640,
+      "confidence": null
+    },
+    {
+      "text": "Opus",
+      "startMs": 1040,
+      "endMs": 1334,
+      "timestampMs": 1040,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "five",
+      "startMs": 1340,
+      "endMs": 1580,
+      "timestampMs": 1340,
+      "confidence": null
+    },
+    {
+      "text": "point",
+      "startMs": 1580,
+      "endMs": 1840,
+      "timestampMs": 1580,
+      "confidence": null
+    },
+    {
+      "text": "six",
+      "startMs": 1840,
+      "endMs": 2114,
+      "timestampMs": 1840,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "turn",
+      "startMs": 2120,
+      "endMs": 2360,
+      "timestampMs": 2120,
+      "confidence": null
+    },
+    {
+      "text": "a",
+      "startMs": 2360,
+      "endMs": 2480,
+      "timestampMs": 2360,
+      "confidence": null
+    },
+    {
+      "text": "prompt",
+      "startMs": 2480,
+      "endMs": 2914,
+      "timestampMs": 2480,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "into",
+      "startMs": 2920,
+      "endMs": 3140,
+      "timestampMs": 2920,
+      "confidence": null
+    },
+    {
+      "text": "a",
+      "startMs": 3140,
+      "endMs": 3260,
+      "timestampMs": 3140,
+      "confidence": null
+    },
+    {
+      "text": "car",
+      "startMs": 3260,
+      "endMs": 3494,
+      "timestampMs": 3260,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "you",
+      "startMs": 3500,
+      "endMs": 3600,
+      "timestampMs": 3500,
+      "confidence": null
+    },
+    {
+      "text": "can",
+      "startMs": 3600,
+      "endMs": 4000,
+      "timestampMs": 3600,
+      "confidence": null
+    },
+    {
+      "text": "actually",
+      "startMs": 4000,
+      "endMs": 4420,
+      "timestampMs": 4000,
+      "confidence": null
+    },
+    {
+      "text": "steer?",
+      "startMs": 4420,
+      "endMs": 5055,
+      "timestampMs": 4420,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Think",
+      "startMs": 5640,
+      "endMs": 5840,
+      "timestampMs": 5640,
+      "confidence": null
+    },
+    {
+      "text": "of",
+      "startMs": 5840,
+      "endMs": 5940,
+      "timestampMs": 5840,
+      "confidence": null
+    },
+    {
+      "text": "a",
+      "startMs": 5940,
+      "endMs": 6020,
+      "timestampMs": 5940,
+      "confidence": null
+    },
+    {
+      "text": "workshop.",
+      "startMs": 6020,
+      "endMs": 6575,
+      "timestampMs": 6020,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Opus",
+      "startMs": 6880,
+      "endMs": 7260,
+      "timestampMs": 6880,
+      "confidence": null
+    },
+    {
+      "text": "is",
+      "startMs": 7260,
+      "endMs": 7360,
+      "timestampMs": 7260,
+      "confidence": null
+    },
+    {
+      "text": "the",
+      "startMs": 7360,
+      "endMs": 7480,
+      "timestampMs": 7360,
+      "confidence": null
+    },
+    {
+      "text": "brain.",
+      "startMs": 7480,
+      "endMs": 7975,
+      "timestampMs": 7480,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "It",
+      "startMs": 8200,
+      "endMs": 8340,
+      "timestampMs": 8200,
+      "confidence": null
+    },
+    {
+      "text": "plans",
+      "startMs": 8340,
+      "endMs": 8640,
+      "timestampMs": 8340,
+      "confidence": null
+    },
+    {
+      "text": "a",
+      "startMs": 8640,
+      "endMs": 8720,
+      "timestampMs": 8640,
+      "confidence": null
+    },
+    {
+      "text": "car,",
+      "startMs": 8720,
+      "endMs": 9280,
+      "timestampMs": 8720,
+      "confidence": null
+    },
+    {
+      "text": "a",
+      "startMs": 9280,
+      "endMs": 9380,
+      "timestampMs": 9280,
+      "confidence": null
+    },
+    {
+      "text": "track,",
+      "startMs": 9380,
+      "endMs": 9874,
+      "timestampMs": 9380,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "and",
+      "startMs": 9880,
+      "endMs": 10020,
+      "timestampMs": 9880,
+      "confidence": null
+    },
+    {
+      "text": "a",
+      "startMs": 10020,
+      "endMs": 10100,
+      "timestampMs": 10020,
+      "confidence": null
+    },
+    {
+      "text": "race",
+      "startMs": 10100,
+      "endMs": 10374,
+      "timestampMs": 10100,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "against",
+      "startMs": 10380,
+      "endMs": 10600,
+      "timestampMs": 10380,
+      "confidence": null
+    },
+    {
+      "text": "the",
+      "startMs": 10600,
+      "endMs": 10680,
+      "timestampMs": 10600,
+      "confidence": null
+    },
+    {
+      "text": "clock.",
+      "startMs": 10680,
+      "endMs": 11135,
+      "timestampMs": 10680,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Claude",
+      "startMs": 11520,
+      "endMs": 11840,
+      "timestampMs": 11520,
+      "confidence": null
+    },
+    {
+      "text": "Code",
+      "startMs": 11840,
+      "endMs": 12134,
+      "timestampMs": 11840,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "is",
+      "startMs": 12140,
+      "endMs": 12240,
+      "timestampMs": 12140,
+      "confidence": null
+    },
+    {
+      "text": "the",
+      "startMs": 12240,
+      "endMs": 12360,
+      "timestampMs": 12240,
+      "confidence": null
+    },
+    {
+      "text": "hands.",
+      "startMs": 12360,
+      "endMs": 12875,
+      "timestampMs": 12360,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "It",
+      "startMs": 12960,
+      "endMs": 13160,
+      "timestampMs": 12960,
+      "confidence": null
+    },
+    {
+      "text": "edits",
+      "startMs": 13160,
+      "endMs": 13480,
+      "timestampMs": 13160,
+      "confidence": null
+    },
+    {
+      "text": "project",
+      "startMs": 13480,
+      "endMs": 13820,
+      "timestampMs": 13480,
+      "confidence": null
+    },
+    {
+      "text": "files",
+      "startMs": 13820,
+      "endMs": 14254,
+      "timestampMs": 13820,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "and",
+      "startMs": 14260,
+      "endMs": 14380,
+      "timestampMs": 14260,
+      "confidence": null
+    },
+    {
+      "text": "can",
+      "startMs": 14380,
+      "endMs": 14600,
+      "timestampMs": 14380,
+      "confidence": null
+    },
+    {
+      "text": "run",
+      "startMs": 14600,
+      "endMs": 14800,
+      "timestampMs": 14600,
+      "confidence": null
+    },
+    {
+      "text": "a",
+      "startMs": 14800,
+      "endMs": 14880,
+      "timestampMs": 14800,
+      "confidence": null
+    },
+    {
+      "text": "build.",
+      "startMs": 14880,
+      "endMs": 15295,
+      "timestampMs": 14880,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Unreal",
+      "startMs": 15620,
+      "endMs": 16000,
+      "timestampMs": 15620,
+      "confidence": null
+    },
+    {
+      "text": "Engine",
+      "startMs": 16000,
+      "endMs": 16354,
+      "timestampMs": 16000,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "is",
+      "startMs": 16360,
+      "endMs": 16480,
+      "timestampMs": 16360,
+      "confidence": null
+    },
+    {
+      "text": "the",
+      "startMs": 16480,
+      "endMs": 16600,
+      "timestampMs": 16480,
+      "confidence": null
+    },
+    {
+      "text": "workshop.",
+      "startMs": 16600,
+      "endMs": 17195,
+      "timestampMs": 16600,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "The",
+      "startMs": 17500,
+      "endMs": 17640,
+      "timestampMs": 17500,
+      "confidence": null
+    },
+    {
+      "text": "car",
+      "startMs": 17640,
+      "endMs": 17920,
+      "timestampMs": 17640,
+      "confidence": null
+    },
+    {
+      "text": "model",
+      "startMs": 17920,
+      "endMs": 18214,
+      "timestampMs": 17920,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "can",
+      "startMs": 18220,
+      "endMs": 18420,
+      "timestampMs": 18220,
+      "confidence": null
+    },
+    {
+      "text": "come",
+      "startMs": 18420,
+      "endMs": 18620,
+      "timestampMs": 18420,
+      "confidence": null
+    },
+    {
+      "text": "from",
+      "startMs": 18620,
+      "endMs": 18880,
+      "timestampMs": 18620,
+      "confidence": null
+    },
+    {
+      "text": "Blender.",
+      "startMs": 18880,
+      "endMs": 19455,
+      "timestampMs": 18880,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "A",
+      "startMs": 19740,
+      "endMs": 19820,
+      "timestampMs": 19740,
+      "confidence": null
+    },
+    {
+      "text": "script",
+      "startMs": 19820,
+      "endMs": 20180,
+      "timestampMs": 19820,
+      "confidence": null
+    },
+    {
+      "text": "can",
+      "startMs": 20180,
+      "endMs": 20314,
+      "timestampMs": 20180,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "place",
+      "startMs": 20320,
+      "endMs": 20660,
+      "timestampMs": 20320,
+      "confidence": null
+    },
+    {
+      "text": "barriers",
+      "startMs": 20660,
+      "endMs": 21114,
+      "timestampMs": 20660,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "in",
+      "startMs": 21120,
+      "endMs": 21220,
+      "timestampMs": 21120,
+      "confidence": null
+    },
+    {
+      "text": "the",
+      "startMs": 21220,
+      "endMs": 21320,
+      "timestampMs": 21220,
+      "confidence": null
+    },
+    {
+      "text": "editor.",
+      "startMs": 21320,
+      "endMs": 21835,
+      "timestampMs": 21320,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "And",
+      "startMs": 22120,
+      "endMs": 22280,
+      "timestampMs": 22120,
+      "confidence": null
+    },
+    {
+      "text": "Blueprints",
+      "startMs": 22280,
+      "endMs": 22934,
+      "timestampMs": 22280,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "give",
+      "startMs": 22940,
+      "endMs": 23280,
+      "timestampMs": 22940,
+      "confidence": null
+    },
+    {
+      "text": "Unreal",
+      "startMs": 23280,
+      "endMs": 23620,
+      "timestampMs": 23280,
+      "confidence": null
+    },
+    {
+      "text": "the",
+      "startMs": 23620,
+      "endMs": 23760,
+      "timestampMs": 23620,
+      "confidence": null
+    },
+    {
+      "text": "rules",
+      "startMs": 23760,
+      "endMs": 24074,
+      "timestampMs": 23760,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "for",
+      "startMs": 24080,
+      "endMs": 24300,
+      "timestampMs": 24080,
+      "confidence": null
+    },
+    {
+      "text": "what",
+      "startMs": 24300,
+      "endMs": 24560,
+      "timestampMs": 24300,
+      "confidence": null
+    },
+    {
+      "text": "happens",
+      "startMs": 24560,
+      "endMs": 24994,
+      "timestampMs": 24560,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "when",
+      "startMs": 25000,
+      "endMs": 25180,
+      "timestampMs": 25000,
+      "confidence": null
+    },
+    {
+      "text": "you",
+      "startMs": 25180,
+      "endMs": 25320,
+      "timestampMs": 25180,
+      "confidence": null
+    },
+    {
+      "text": "hit",
+      "startMs": 25320,
+      "endMs": 25480,
+      "timestampMs": 25320,
+      "confidence": null
+    },
+    {
+      "text": "the",
+      "startMs": 25480,
+      "endMs": 25620,
+      "timestampMs": 25480,
+      "confidence": null
+    },
+    {
+      "text": "gas.",
+      "startMs": 25620,
+      "endMs": 26035,
+      "timestampMs": 25620,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Now",
+      "startMs": 26800,
+      "endMs": 27000,
+      "timestampMs": 26800,
+      "confidence": null
+    },
+    {
+      "text": "comes",
+      "startMs": 27000,
+      "endMs": 27220,
+      "timestampMs": 27000,
+      "confidence": null
+    },
+    {
+      "text": "the",
+      "startMs": 27220,
+      "endMs": 27360,
+      "timestampMs": 27220,
+      "confidence": null
+    },
+    {
+      "text": "test",
+      "startMs": 27360,
+      "endMs": 27640,
+      "timestampMs": 27360,
+      "confidence": null
+    },
+    {
+      "text": "drive.",
+      "startMs": 27640,
+      "endMs": 28095,
+      "timestampMs": 27640,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Say",
+      "startMs": 28320,
+      "endMs": 28500,
+      "timestampMs": 28320,
+      "confidence": null
+    },
+    {
+      "text": "the",
+      "startMs": 28500,
+      "endMs": 28640,
+      "timestampMs": 28500,
+      "confidence": null
+    },
+    {
+      "text": "car",
+      "startMs": 28640,
+      "endMs": 28914,
+      "timestampMs": 28640,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "goes",
+      "startMs": 28920,
+      "endMs": 29120,
+      "timestampMs": 28920,
+      "confidence": null
+    },
+    {
+      "text": "straight",
+      "startMs": 29120,
+      "endMs": 29514,
+      "timestampMs": 29120,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "through",
+      "startMs": 29520,
+      "endMs": 29760,
+      "timestampMs": 29520,
+      "confidence": null
+    },
+    {
+      "text": "a",
+      "startMs": 29760,
+      "endMs": 29820,
+      "timestampMs": 29760,
+      "confidence": null
+    },
+    {
+      "text": "barrier.",
+      "startMs": 29820,
+      "endMs": 30415,
+      "timestampMs": 29820,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Great",
+      "startMs": 30780,
+      "endMs": 31200,
+      "timestampMs": 30780,
+      "confidence": null
+    },
+    {
+      "text": "shortcut.",
+      "startMs": 31200,
+      "endMs": 31855,
+      "timestampMs": 31200,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Show",
+      "startMs": 32160,
+      "endMs": 32440,
+      "timestampMs": 32160,
+      "confidence": null
+    },
+    {
+      "text": "Claude",
+      "startMs": 32440,
+      "endMs": 32740,
+      "timestampMs": 32440,
+      "confidence": null
+    },
+    {
+      "text": "Code",
+      "startMs": 32740,
+      "endMs": 33074,
+      "timestampMs": 32740,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "what",
+      "startMs": 33080,
+      "endMs": 33300,
+      "timestampMs": 33080,
+      "confidence": null
+    },
+    {
+      "text": "happened.",
+      "startMs": 33300,
+      "endMs": 33895,
+      "timestampMs": 33300,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "It",
+      "startMs": 34060,
+      "endMs": 34160,
+      "timestampMs": 34060,
+      "confidence": null
+    },
+    {
+      "text": "can",
+      "startMs": 34160,
+      "endMs": 34420,
+      "timestampMs": 34160,
+      "confidence": null
+    },
+    {
+      "text": "adjust",
+      "startMs": 34420,
+      "endMs": 34754,
+      "timestampMs": 34420,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "the",
+      "startMs": 34760,
+      "endMs": 34900,
+      "timestampMs": 34760,
+      "confidence": null
+    },
+    {
+      "text": "collision",
+      "startMs": 34900,
+      "endMs": 35280,
+      "timestampMs": 34900,
+      "confidence": null
+    },
+    {
+      "text": "settings.",
+      "startMs": 35280,
+      "endMs": 35875,
+      "timestampMs": 35280,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Then",
+      "startMs": 36020,
+      "endMs": 36200,
+      "timestampMs": 36020,
+      "confidence": null
+    },
+    {
+      "text": "you",
+      "startMs": 36200,
+      "endMs": 36360,
+      "timestampMs": 36200,
+      "confidence": null
+    },
+    {
+      "text": "try",
+      "startMs": 36360,
+      "endMs": 36554,
+      "timestampMs": 36360,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "the",
+      "startMs": 36560,
+      "endMs": 36720,
+      "timestampMs": 36560,
+      "confidence": null
+    },
+    {
+      "text": "same",
+      "startMs": 36720,
+      "endMs": 37020,
+      "timestampMs": 36720,
+      "confidence": null
+    },
+    {
+      "text": "corner",
+      "startMs": 37020,
+      "endMs": 37420,
+      "timestampMs": 37020,
+      "confidence": null
+    },
+    {
+      "text": "again.",
+      "startMs": 37420,
+      "endMs": 37915,
+      "timestampMs": 37420,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Now",
+      "startMs": 38260,
+      "endMs": 38680,
+      "timestampMs": 38260,
+      "confidence": null
+    },
+    {
+      "text": "close",
+      "startMs": 38680,
+      "endMs": 39140,
+      "timestampMs": 38680,
+      "confidence": null
+    },
+    {
+      "text": "Claude",
+      "startMs": 39140,
+      "endMs": 39675,
+      "timestampMs": 39140,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "and",
+      "startMs": 39960,
+      "endMs": 40080,
+      "timestampMs": 39960,
+      "confidence": null
+    },
+    {
+      "text": "hit",
+      "startMs": 40080,
+      "endMs": 40300,
+      "timestampMs": 40080,
+      "confidence": null
+    },
+    {
+      "text": "the",
+      "startMs": 40300,
+      "endMs": 40400,
+      "timestampMs": 40300,
+      "confidence": null
+    },
+    {
+      "text": "gas.",
+      "startMs": 40400,
+      "endMs": 40895,
+      "timestampMs": 40400,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Unreal",
+      "startMs": 41440,
+      "endMs": 42000,
+      "timestampMs": 41440,
+      "confidence": null
+    },
+    {
+      "text": "reads",
+      "startMs": 42000,
+      "endMs": 42274,
+      "timestampMs": 42000,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "your",
+      "startMs": 42280,
+      "endMs": 42420,
+      "timestampMs": 42280,
+      "confidence": null
+    },
+    {
+      "text": "input,",
+      "startMs": 42420,
+      "endMs": 42995,
+      "timestampMs": 42420,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "moves",
+      "startMs": 43060,
+      "endMs": 43320,
+      "timestampMs": 43060,
+      "confidence": null
+    },
+    {
+      "text": "the",
+      "startMs": 43320,
+      "endMs": 43460,
+      "timestampMs": 43320,
+      "confidence": null
+    },
+    {
+      "text": "car,",
+      "startMs": 43460,
+      "endMs": 43874,
+      "timestampMs": 43460,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "and",
+      "startMs": 43880,
+      "endMs": 44040,
+      "timestampMs": 43880,
+      "confidence": null
+    },
+    {
+      "text": "draws",
+      "startMs": 44040,
+      "endMs": 44340,
+      "timestampMs": 44040,
+      "confidence": null
+    },
+    {
+      "text": "the",
+      "startMs": 44340,
+      "endMs": 44454,
+      "timestampMs": 44340,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "next",
+      "startMs": 44460,
+      "endMs": 44680,
+      "timestampMs": 44460,
+      "confidence": null
+    },
+    {
+      "text": "frame.",
+      "startMs": 44680,
+      "endMs": 45175,
+      "timestampMs": 44680,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "The",
+      "startMs": 45360,
+      "endMs": 45500,
+      "timestampMs": 45360,
+      "confidence": null
+    },
+    {
+      "text": "timer’s",
+      "startMs": 45500,
+      "endMs": 45974,
+      "timestampMs": 45500,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "still",
+      "startMs": 45980,
+      "endMs": 46360,
+      "timestampMs": 45980,
+      "confidence": null
+    },
+    {
+      "text": "ticking.",
+      "startMs": 46360,
+      "endMs": 46935,
+      "timestampMs": 46360,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "If",
+      "startMs": 47320,
+      "endMs": 47420,
+      "timestampMs": 47320,
+      "confidence": null
+    },
+    {
+      "text": "you’d",
+      "startMs": 47420,
+      "endMs": 47680,
+      "timestampMs": 47420,
+      "confidence": null
+    },
+    {
+      "text": "keep",
+      "startMs": 47680,
+      "endMs": 47934,
+      "timestampMs": 47680,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "that",
+      "startMs": 47940,
+      "endMs": 48140,
+      "timestampMs": 47940,
+      "confidence": null
+    },
+    {
+      "text": "shortcut,",
+      "startMs": 48140,
+      "endMs": 48795,
+      "timestampMs": 48140,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "like",
+      "startMs": 48880,
+      "endMs": 49220,
+      "timestampMs": 48880,
+      "confidence": null
+    },
+    {
+      "text": "and",
+      "startMs": 49220,
+      "endMs": 49340,
+      "timestampMs": 49220,
+      "confidence": null
+    },
+    {
+      "text": "subscribe",
+      "startMs": 49340,
+      "endMs": 49894,
+      "timestampMs": 49340,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "to",
+      "startMs": 49900,
+      "endMs": 50100,
+      "timestampMs": 49900,
+      "confidence": null
+    },
+    {
+      "text": "understand",
+      "startMs": 50100,
+      "endMs": 50594,
+      "timestampMs": 50100,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "tech",
+      "startMs": 50600,
+      "endMs": 50960,
+      "timestampMs": 50600,
+      "confidence": null
+    },
+    {
+      "text": "more",
+      "startMs": 50960,
+      "endMs": 51260,
+      "timestampMs": 50960,
+      "confidence": null
+    },
+    {
+      "text": "intuitively.",
+      "startMs": 51260,
+      "endMs": 52055,
+      "timestampMs": 51260,
+      "confidence": null
+    }
+  ]
+]

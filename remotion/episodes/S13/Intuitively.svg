@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="899" height="215" viewBox="0 0 899 215">
+<g transform="translate(25 25) scale(.42)"><g id="Circuit-logo" transform="translate(-185 -148)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path id="Ivory-trace" stroke="#f4f0e4" stroke-width="14" d="M399 177H237L203 211V224L216 237H281Q299 237 299 255V441Q299 459 281 459H225L203 481V509L217 523H463L497 489V475L485 463H419Q401 463 401 445V395"/>
+<path id="Signal" stroke="#ffda39" stroke-width="14" d="M401 395V273L435 239H474L497 216V191L483 177H457"/>
+<g id="Contacts" stroke-width="5" fill="#411426"><circle cx="401" cy="395" r="11" stroke="#f5eee1"/><circle cx="418" cy="256" r="11" stroke="#eadcb4"/></g>
+<path id="Tip" fill="#ffda39" d="M439 177L457 159L475 177L457 195Z"/></g></g>
+<g id="Lettering" fill="#f4f0e4" fill-rule="evenodd" transform="translate(200 49)"><path id="letter-1-I" transform="translate(0 0)" d="M0 0H20V108H0Z"/>
+<path id="letter-2-n" transform="translate(29 0)" d="M0 32H19V44C32 21 76 25 76 60V108H56V66C56 39 20 41 20 67V108H0Z"/>
+<path id="letter-3-t" transform="translate(118 0)" d="M14 10H34V32H56V49H34V84Q34 91 41 91H56V108H32Q14 108 14 90V49H0V32H14Z"/>
+<path id="letter-4-u" transform="translate(180 0)" d="M0 32H20V74C20 102 56 100 56 73V32H76V108H57V96C44 119 0 115 0 80Z"/>
+<path id="letter-5-i" transform="translate(269 0)" d="M1 32H21V108H1ZM-1 11a12 12 0 1 0 24 0a12 12 0 1 0-24 0"/>
+<path id="letter-6-t" transform="translate(301 0)" d="M14 10H34V32H56V49H34V84Q34 91 41 91H56V108H32Q14 108 14 90V49H0V32H14Z"/>
+<path id="letter-7-i" transform="translate(363 0)" d="M1 32H21V108H1ZM-1 11a12 12 0 1 0 24 0a12 12 0 1 0-24 0"/>
+<path id="letter-8-v" transform="translate(395 0)" d="M0 32H21L40 87L59 32H80L52 108H28Z"/>
+<path id="letter-9-e" transform="translate(482 0)" d="M77 76H21C23 94 47 100 58 84L75 91C64 121 0 117 0 70C0 17 82 16 77 76ZM21 62H57C54 43 25 41 21 62Z"/>
+<path id="letter-10-l" transform="translate(570 0)" d="M1 0H21V108H1Z"/>
+<path id="letter-11-y" transform="translate(603 0)" d="M0 32H20V74Q20 93 38 93Q56 93 56 72V32H76V117Q76 139 53 139H5V121H48Q56 121 56 112V98C37 122 0 106 0 80Z"/></g>
+</svg>
