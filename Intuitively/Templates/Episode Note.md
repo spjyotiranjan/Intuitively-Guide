@@ -4,6 +4,7 @@ tags:
 kind: episode
 episode_id:
 idea_url:
+idea_code:
 script_note:
 script_revision:
 ---
@@ -17,7 +18,7 @@ Read [[Intuitively/Studio/Intuitively Edit Standard|Intuitively Edit Standard]] 
 - Creator authorization and date for this revision, including separate authorization for any paid take
 - First verified fact, visible mechanism and payoff. Note the limits of any comparison. Record the story structure, subject on frame one and the visible result the viewer gets by one second for a Short or ten seconds for long form.
 - Viewer promise, title, core keywords and the real subject or mechanism representing each on the cover. Link any packaging test or relevant source observation.
-- Editable Remotion source path
+- Notion idea code (S or L number) and matching Remotion source path
 - Intuitively Temp — episode folder and current review version links
 - Intuitively Final Video — approved package link and transfer status
 - Delivery format and render settings

@@ -3,7 +3,7 @@ tags: [intuitively]
 ---
 # Episode Notes
 
-Use the INTU ID for each episode note and production folder. Keep status here and approval evidence in the episode note. See [[Intuitively/Studio/Production Workflow]].
+Keep the INTU ID for episode notes and links. Name production and Drive folders with the S or L code from the Notion idea. Keep status here and approval evidence in the episode note. See [[Intuitively/Studio/Production Workflow]].
 
 | Release | Episode | Episode status |
 | --- | --- | --- |

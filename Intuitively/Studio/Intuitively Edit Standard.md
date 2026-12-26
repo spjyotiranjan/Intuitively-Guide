@@ -119,7 +119,7 @@ Skip routine preflights, proofs, test edits, node readbacks, broad technical rev
 > Save the editable timeline and leave the preview paused in Remotion Studio for creator review. Render a final MP4 after the creator explicitly requests export or approves the finished cut for delivery.
 
 - Export the approved named composition as high-quality H.264 MP4 with stereo AAC. Record Remotion's completion or failure status. Skip video checks during and after export unless explicitly requested.
-- Place the title-named MP4 and in-house thumbnail in Google Drive under `Intuitively Final Video/<INTU-ID>/`. Short captions are in-video. Long form includes a separate UTF-8 `English.srt` timed to final speech, including both cues. Use short phrases, up to two lines of about 42 characters, with ordered timestamps and no overlap.
+- Place the title-named MP4 and in-house thumbnail in Google Drive under `Intuitively Final Video/<code>/`. Match the S or L code in the Notion idea name. Short captions are in-video. Long form includes a separate UTF-8 `English.srt` timed to final speech, including both cues. Use short phrases, up to two lines of about 42 characters, with ordered timestamps and no overlap.
 - Record the timeline, final Drive links and render result. Follow [YouTube Delivery](YouTube%20Delivery.md) for the metadata, final package approval and vidIQ scheduling.
 
 ## 7. Shorts · 14 December 2026

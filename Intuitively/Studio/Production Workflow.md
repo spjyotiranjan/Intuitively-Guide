@@ -17,7 +17,7 @@ Before creator review, complete the [[Intuitively/Studio/Intuitively Edit Standa
 **The script sets the pace.** On each new or revised script, open the [[Intuitively/Skills/intuitively-narration/SKILL#Check the flow before approval|flow check]], [[Intuitively/Reference Library/Narration and Plugs#Write the pauses into the script|punctuation and scripted pauses]] and [[Intuitively/Reference Library/Narration and Plugs#Drama 3 paired delivery tags|paired-tag rules]]. Keep bracket direction conversational across every paragraph and mid-sentence pairs rare. Verify the full directed text and **1.1×** generation speed before recording. Check the resulting pauses and delivery in the recorded speech check below. Apply the [[Intuitively/Studio/Visual Guide#Subtle background movement and depth|background motion check]] through all holds and transitions.
 
 1. At creator kickoff, use the [[Intuitively/Skills/intuitively-narration/SKILL|script and narration guide]]. Use the existing revision where available and save drafts for approval. Use the exact approved revision before paid narration. One Fish Audio take is authorized per approved production. Additional paid takes require creator approval.
-2. Match any existing episode ID to the [[Intuitively/Episodes/Episode Index|episode record]]. Assign the next number in the selected format pool. S## and L## are independent of discovery numbering. Keep the idea URL and use the unique INTU ID for the folder under `remotion/episodes/`. Create or update the [[Intuitively/Templates/Episode Note|episode note]] with the script revision and repository paths and Google Drive links.
+2. Match any existing episode ID to the [[Intuitively/Episodes/Episode Index|episode record]]. Copy the S or L code from the Notion idea name and keep the idea URL. Confirm any missing or conflicting code before creating folders. Create or update the [[Intuitively/Templates/Episode Note|episode note]] with the script revision and repository paths and Google Drive links.
 3. Prepare the audio, review references and get creator approval under [[#Plan and approve visuals]].
 4. Build the approved picture using the [[Intuitively/Studio/Intuitively Edit Standard#Remotion workflow|Remotion workflow]]. Follow the corrected A1 timing, preserve editable sources and complete the episode checks. Save the timeline source and leave the preview paused in Remotion Studio for creator playback — do not export automatically. Use the configured production tools. Keep Computer Use and UI automation out of video production.
 5. When the creator approves the finished cut for delivery or explicitly requests export, render the approved Remotion timeline. Record the cut approval, date, render outcome and final Drive links in the episode note. For YouTube release, follow [YouTube Delivery](YouTube%20Delivery.md) to research metadata, select the next available slot and schedule the exact approved package through vidIQ. Update the episode index and release queue.
@@ -45,10 +45,12 @@ Identify every real-world subject in the script and shot plan for the [[Intuitiv
 
 ## Where files live
 
-Keep editable Remotion projects in GitHub under `remotion/episodes/<INTU-ID>/`. Use the same episode ID in both private Google Drive folders.
+Use the exact code from the Notion idea name for all three folders. Preserve leading zeros, for example `S05` for a Short or `L02` for long form. Keep the INTU ID for the episode note and links.
 
-- **Intuitively Temp/<INTU-ID>/** holds source media, narration takes, working assets, intermediate clips and versioned review files throughout production. Link the current review version in the episode note at each handoff.
-- **Intuitively Final Video/<INTU-ID>/** holds only the approved delivery package. After export authorization and a successful render, upload the title-named MP4, selected thumbnail and, for long form, `English.srt`. Follow the [[Intuitively/Studio/Intuitively Edit Standard|export standard]].
+- `remotion/episodes/<code>/` holds the editable project in GitHub.
+
+- `Intuitively Temp/<code>/` holds source media, narration takes, working assets, intermediate clips and versioned review files throughout production. Link the current review version in the episode note at each handoff.
+- `Intuitively Final Video/<code>/` holds only the approved delivery package. After export authorization and a successful render, upload the title-named MP4, selected thumbnail and, for long form, `English.srt`. Follow the [[Intuitively/Studio/Intuitively Edit Standard|export standard]].
 
 Local copies are temporary. Verify each Drive upload and record its link before reporting delivery. If access fails, keep the local files and mark the transfer pending.
 
