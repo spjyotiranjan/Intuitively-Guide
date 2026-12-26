@@ -12,3 +12,7 @@ Production start and first transition revision, approximately 25 minutes. Locked
 ## 20 December 2026 · [[Intuitively/Episodes/INTU-16|S07 export]]
 
 Creator approved Cut 02 for export and requested the “ChatGPT Live 1.2” visual label and cover update. Rendered the 50-second master and checked the exported frames, video and audio. The package is in `D:/Intuitively Final Videos/Shorts/S07` for creator signoff.
+
+## 26 December 2026 · [[Intuitively/Episodes/INTU-24|S13 · The shortcut]]
+
+Built the approved Plan 03 with the v2 performance, the illustrated race and matched collision replay in [S13-Cut03](../../remotion/episodes/S13/README.md). Picture assembly and final rendering took about 17 minutes. The creator approved the local references and saved viewing notes after external playback failed. Updated the Shorts colour guidance and preview. Corrected a stereo level change, rechecked the entire cut and verified the uploaded [review MP4](https://drive.google.com/file/d/1PBnXarKtOmAF1ht4xB7rpT_SEMNV3FQJ/view?usp=drivesdk). The car, timer and controller remain episode assets. The Notion tracker is in Review pending creator feedback.

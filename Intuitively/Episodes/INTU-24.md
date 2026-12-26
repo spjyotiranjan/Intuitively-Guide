@@ -4,7 +4,7 @@ kind: episode
 format: Short
 release: S13
 script_revision: 2
-status: In production
+status: Review
 ---
 # S13 · How Can Claude Opus 5.6 Make a Game You Can Actually Play?
 
@@ -46,3 +46,23 @@ S07 Through the phone 0–2.8 s and Around the mug 0–2.7 s keep a prop legible
 The direct YouTube links returned 403 from this Cloud workspace. No paid vidIQ operation was used. The following are saved guide observations only. Kurzgesagt 00:30–00:40 preserves the pose through a cutaway. Keep the controller anchored. Kind of Burgundy 04:15–04:35 and 07:25 isolate a change and give it a reaction. Use the single setting and raised eyebrow.
 
 The creator explicitly approved the 11 local studies, Cosmos demo and saved timestamped notes in place of external playback for this cut. [Verified A1 source](https://drive.google.com/file/d/1eTLimKrn1Lf_k03WjzEvZXXYGxliPgq4/view). The editable identity assets came from the supplied Intuitively Identity v3 archive.
+
+## Cut 03 · Source and mix
+
+[Remotion composition](../../remotion/episodes/S13/Cut.jsx) · [Picture](../../remotion/episodes/S13/race.js) · [English timings](../../remotion/episodes/S13/English.srt) · [Media archive](https://drive.google.com/file/d/1H9jc4P07FRaVFcotbxp0PWcZqIyS_jSE/view?usp=drivesdk)
+
+Verified the working archive on Drive against the local 41,929,745-byte file and its MD5. Extract it at the checkout root. The editable project uses Remotion 4.0.551 and the installed Explainer Video 4.0.0 runtime. Identity v3 is recoloured on the episode copies only. The studio guide now specifies vibrant colours without blue for Shorts. Long-form direction is unchanged.
+
+The A1 copy starts at −2 dB with gentle peak control and make-up gain. The original sparse instrumental from Sound is 52.1 seconds. It starts under the moving car, leaves the short joke exposed and resolves as the lettering lands. The music is 25.09 dB below speech across active words. The movement, switches and impact use original synthesis on A3–A5. The +1 dB programme lift is printed once on all five stems. The first playtest has no crash cue. The second contact is at 37.22 s.
+
+The initial framing check caught a collision between the prompt and the sky, a car crowding the playtest label and a monitor edge during the push. Reframed those shots, kept the trigger connected to the diagram and checked the revised entrance and replay. The silent 1,562-frame render has a single 30 fps timebase. Decoded and sampled every frame, including the joins at 521 and 1042. No repeated frames or visible blue were detected.
+
+## Cut 03 · Creator review
+
+[Watch Cut 03](https://drive.google.com/file/d/1PBnXarKtOmAF1ht4xB7rpT_SEMNV3FQJ/view?usp=drivesdk) · [Rebuild instructions](../../remotion/episodes/S13/README.md) · [Sound cues](../../remotion/episodes/S13/sound-cues.json)
+
+The review file runs 52.067 seconds at 1080 × 1920, H.264 at 30 fps with 48 kHz stereo AAC. Checked all 1,562 decoded frames for the corner emblem at native size, repeated pictures and unintended blue. Checked the prompt, controller, hands and eye line, both passes at the bend, the timing display after closing Claude, the lap gate and the final lettering. All 154 spoken words have active caption highlights.
+
+The stereo render reduced the mono performance by 3 dB. [The finishing step](../../remotion/episodes/S13/finish.sh) keeps the same video stream and mixes the five source WAVs with A1 at unity on both channels. The verified cut measures −15.0 LUFS integrated and −2.5 dBTP. Listened through the complete mix and measured zero narration drift in all five sections, including the invitation. The uploaded MP4 matches the local 24,665,594-byte file, MD5 `81df7770bb028c8866718dcec58ffa59`.
+
+The next decision is creator approval of this review cut. Publication and final delivery remain pending.

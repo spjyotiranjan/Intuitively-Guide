@@ -34,8 +34,11 @@ The source of the shot animation is race.js. All three render ranges share the s
 For an authorized review render, run this at the studio root.
 
 ```sh
-npx remotion render remotion/index.jsx S13-Cut03 out/S13-Cut-03.mp4 --codec=h264 --crf=16 --jpeg-quality=96 --audio-codec=aac --audio-bitrate=256k --sample-rate=48000 --concurrency=3 --pixel-format=yuv420p --x264-preset=veryfast
+npx remotion render remotion/index.jsx S13-Cut03 out/S13-Remotion.mp4 --codec=h264 --crf=16 --jpeg-quality=96 --audio-codec=aac --audio-bitrate=256k --sample-rate=48000 --concurrency=3 --pixel-format=yuv420p --x264-preset=veryfast
+bash remotion/episodes/S13/finish.sh
 ```
+
+The second step copies the rendered picture and mixes the five WAV stems into out/S13-Cut-03.mp4. It sends A1 to both channels at unity to avoid a 3 dB reduction when the mono voice is panned to stereo. All stems already include the programme gain. To keep a previous review cut, supply separate input and output paths to finish.sh.
 
 ## Credits
 
