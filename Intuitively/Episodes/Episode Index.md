@@ -27,4 +27,4 @@ Keep the INTU ID for episode notes and links. Name production and Drive folders 
 | S10 | [[Intuitively/Episodes/INTU-19\|Why Is This FPS Boost Heavier at 2× but Lighter at 4×?]] | Exported · Cover v5 review |
 | S11 | [[Intuitively/Episodes/INTU-21\|How Does NVIDIA Ray Trace a Forest With 60 Million Plants?]] | Exported · Cut 02 and cover v2 |
 | S12 | [[Intuitively/Episodes/INTU-23\|Can AI Build the Screen You Ask For?]] | Review |
-| S13 | [[Intuitively/Episodes/INTU-24\|How Can Claude Opus 5.6 Make a Game You Can Actually Play?]] | Review · Cut 03 |
+| S13 | [[Intuitively/Episodes/INTU-24\|How Can Claude Opus 5.6 Make a Game You Can Actually Play?]] | Revision requested · Cut 03 |
